@@ -1,0 +1,12 @@
+/* --- Tablet and phone --- */
+@media (max-width: 767.98px) {
+  .site-nav { background: var(--color-surface-hi); backdrop-filter: blur(14px); }
+  .nav-links { padding-block: var(--space-md); }
+  .hero { min-height: auto; padding-block: var(--space-2xl) var(--space-xl); }
+  .panel { padding: var(--space-lg); }
+  .cta { padding: var(--space-xl); }
+  .tl-card { grid-template-columns: minmax(0, 1fr); }
+  .tl-card .btn-ghost, .tl-card .tag { justify-self: start; }
+  .timeline { padding-left: var(--space-xl); }
+  .tl-dot { left: calc(-1 * var(--space-xl) + 8px); }
+}

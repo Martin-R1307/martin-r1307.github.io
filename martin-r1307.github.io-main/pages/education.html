@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Educación | Martín Ruppel</title>
+  <meta name="description" content="Formación y certificaciones de Martín Ruppel.">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600&f[]=general-sans@400,500&display=swap">
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="stylesheet" href="../styles/responsive.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-md site-nav" aria-label="Principal">
+    <div class="container">
+      <a class="logo" href="../index.html"><span class="logo-mark" aria-hidden="true">MR</span>Martín Ruppel</a>
+      <button class="navbar-toggler menu-toggle" id="menu-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#nav-links" aria-controls="nav-links" aria-expanded="false" aria-label="Abrir menú"><i class="bi bi-list" aria-hidden="true"></i></button>
+      <div class="collapse navbar-collapse" id="nav-links">
+        <ul class="navbar-nav ms-auto nav-links">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="education.html" aria-current="page">Educación</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="container page-head">
+      <h1 data-split>Educación y certificaciones</h1>
+    </section>
+    <section class="container">
+      <ol class="timeline spot">
+        <li class="tl-item">
+          <span class="tl-dot" aria-hidden="true"></span>
+          <div class="panel tl-card edu-card">
+            <div>
+              <span class="tl-year">2022 a hoy</span>
+              <h2>Tecnólogo en Informática</h2>
+              <p class="muted">UTEC Paysandú</p>
+            </div>
+            <span class="tag">En curso</span>
+          </div>
+        </li>
+        <li class="tl-item">
+          <span class="tl-dot" aria-hidden="true"></span>
+          <div class="panel tl-card edu-card">
+            <div>
+              <span class="tl-year">2025</span>
+              <h2>Desarrollo Web nivel 1</h2>
+              <p class="muted">Jóvenes a Programar (JAP)</p>
+              <p>Curso completo sobre HTML, CSS, JavaScript y buenas prácticas de desarrollo.</p>
+            </div>
+            <a href="../Certificados/Certificado Jap nivel 1.pdf" target="_blank" rel="noopener" class="btn btn-ghost btn-sm-pill" data-cert>Ver certificado</a>
+          </div>
+        </li>
+        <li class="tl-item">
+          <span class="tl-dot" aria-hidden="true"></span>
+          <div class="panel tl-card edu-card">
+            <div>
+              <span class="tl-year">2025</span>
+              <h2>IA desde cero</h2>
+              <p class="muted">EDUxCeibal</p>
+            </div>
+            <a href="../Certificados/Certificado IA desde cero.pdf" target="_blank" rel="noopener" class="btn btn-ghost btn-sm-pill" data-cert>Ver certificado</a>
+          </div>
+        </li>
+        <li class="tl-item">
+          <span class="tl-dot" aria-hidden="true"></span>
+          <div class="panel tl-card edu-card">
+            <div>
+              <span class="tl-year">2021</span>
+              <h2>Bachiller Tecnológico en Informática</h2>
+              <p class="muted">ITS Paysandú, UTU</p>
+            </div>
+            <a href="../Certificados/Certificado-BACHILLER TECNOLÓGICO EN INFORMÁTICA.pdf" target="_blank" rel="noopener" class="btn btn-ghost btn-sm-pill" data-cert>Ver certificado</a>
+          </div>
+        </li>
+        <li class="tl-item">
+          <span class="tl-dot" aria-hidden="true"></span>
+          <div class="panel tl-card edu-card">
+            <div>
+              <span class="tl-year">2016</span>
+              <h2>Inglés 4</h2>
+              <p class="muted">Academia de Inglés</p>
+            </div>
+            <a href="../Certificados/Certificado Ingles 4.jpeg" target="_blank" rel="noopener" class="btn btn-ghost btn-sm-pill" data-cert>Ver certificado</a>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <div class="modal fade cert-modal" id="cert-modal" tabindex="-1" aria-labelledby="cert-title" aria-hidden="true">
+    <div class="modal-dialog cert-dialog modal-fullscreen-sm-down">
+      <div class="modal-content">
+        <div class="modal-header cert-bar">
+          <div class="cert-meta">
+            <h2 class="modal-title" id="cert-title">Certificado</h2>
+            <p><span class="tl-year" id="cert-year"></span><span class="muted" id="cert-inst"></span></p>
+          </div>
+          <div class="cert-tools">
+            <a class="icon-btn" id="cert-open" href="#" target="_blank" rel="noopener" aria-label="Abrir en pestaña nueva" title="Abrir en pestaña nueva"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+            <a class="icon-btn" id="cert-download" href="#" download aria-label="Descargar" title="Descargar"><i class="bi bi-download" aria-hidden="true"></i></a>
+            <button type="button" class="icon-btn cert-close" data-bs-dismiss="modal" aria-label="Cerrar" title="Cerrar"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+          </div>
+        </div>
+        <div class="modal-body cert-body">
+          <div class="cert-frame" id="cert-frame" aria-busy="true"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 Martín Ruppel</p>
+      <p>Todos los derechos reservados</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../scripts/main.js"></script>
+</body>
+</html>
