@@ -1,0 +1,33 @@
+:root {
+  color-scheme: dark;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.5rem, 4vw + 0.75rem, 4.25rem); --text-display: clamp(3rem, 6vw + 0.5rem, 6rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.25rem); --text-title: clamp(1.25rem, 0.6vw + 1rem, 1.5rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.3125rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 600ms;
+  --color-error: oklch(68% 0.19 27); --color-success: oklch(78% 0.15 160);
+  --container: 1240px; --gutter: 40px; --gap-columns: 24px; --section-gap-s: 96px; --section-gap: 128px; --section-gap-l: 160px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* ground: deep ink with a cool cast */
+  --color-paper: oklch(15.5% 0.018 245); --color-paper-2: oklch(19% 0.022 245); --color-paper-3: oklch(23% 0.024 245);
+  --color-surface: oklch(20% 0.022 245 / 0.62); --color-surface-hi: oklch(25% 0.026 245 / 0.72);
+  --color-line: oklch(100% 0 0 / 0.09); --color-line-hi: oklch(100% 0 0 / 0.18);
+  --color-ink: oklch(97% 0.008 220); --color-ink-2: oklch(84% 0.014 230); --color-muted: oklch(70% 0.02 235);
+  /* the signal: the cyan the site always had, and a mint it fades into */
+  --color-accent: oklch(80% 0.135 205); --color-accent-2: oklch(86% 0.15 165); --color-accent-ink: oklch(17% 0.03 220);
+  --color-focus: oklch(88% 0.13 200);
+  --glow-1: oklch(62% 0.13 205); --glow-2: oklch(66% 0.14 165); --glow-3: oklch(48% 0.10 240);
+
+  /* one tone per skill, so each reads apart */
+  --tone-html: oklch(72% 0.17 42); --tone-css: oklch(70% 0.14 250); --tone-js: oklch(87% 0.16 95);
+  --tone-resp: oklch(80% 0.13 205); --tone-a11y: oklch(78% 0.13 300); --tone-git: oklch(68% 0.19 32);
+  --tone-ps: oklch(74% 0.12 230); --tone-word: oklch(66% 0.15 262); --tone-ppt: oklch(70% 0.17 38); --tone-excel: oklch(70% 0.15 152);
+  --tone-maint: oklch(78% 0.12 80); --tone-hw: oklch(76% 0.13 185); --tone-sw: oklch(74% 0.13 280); --tone-elec: oklch(88% 0.16 100); --tone-auto: oklch(70% 0.10 20);
+
+  --font-display: "Clash Display", "Segoe UI", system-ui, sans-serif; --font-body: "General Sans", "Segoe UI", system-ui, sans-serif;
+  --radius-card: 20px; --radius-tile: 14px; --radius-pill: 999px; --rule-hair: 1px;
+  --shadow-card: 0 1px 0 oklch(100% 0 0 / 0.06) inset, 0 24px 60px -24px oklch(5% 0.02 245 / 0.8);
+  --tracking-display: -0.025em; --display-weight: 600;
+}
